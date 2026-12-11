@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Card Lab | Component Lab</title>
-    <!-- TODO: Voeg hier de Play CDN voor Tailwind CSS v4 toe. -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
   <body>
     <main>
@@ -12,19 +12,23 @@
 
       <!-- TODO: Maak de kaart herkenbaar met een rand en een schaduw.
            Geef haar ruimte ten opzichte van de rest van de pagina. -->
-      <article>
+      <article class="w-full max-w-sm overflow-hidden rounded-2xl border-2 border-yellow-300 bg-zinc-900 shadow-2xl shadow-yellow-300/20">
         <!-- TODO: Geef de foto een duidelijke plek en behoud haar verhouding. -->
-        <img src="assets/festival.jpg" alt="Publiek voor een verlicht festivalpodium in de schemering">
+         <section class="relative">
+          <img src="assets/festival.jpg" alt="Publiek voor een verlicht festivalpodium in de schemering" class="aspect-[4/3] w-full object-cover">
+
+          <span class="absolute top-4 left-4 rounded-full bg-fuchsia-500 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">Buitenfestival</span>
+         </section>
 
         <!-- TODO: Geef de tekst ruimte tot de kaartrand en groepeer de gegevens met tussenruimte. -->
-        <div>
+        <div class="p-6">
           <!-- TODO: Maak de titel het sterkste tekstonderdeel en houd datum en locatie leesbaar. -->
-          <h2>Nacht aan de Kade</h2>
-          <p><time datetime="2027-06-19">Zaterdag 19 juni 2027</time></p>
-          <p>Maaskade, Rotterdam</p>
+          <h2 class="text-3xl font-extrabold uppercase leading-tight text-white">Nacht aan de Kade</h2>
+          <p class="mt-3 text-lg font-bold text-yellow-300"><time datetime="2027-06-19">Zaterdag 19 juni 2027</time></p>
+          <p class="mt-1 text-zinc-300">Maaskade, Rotterdam</p>
 
           <!-- TODO: Geef de ticketactie een herkenbaar accent en voldoende ruimte om te klikken. -->
-          <button type="button">Bekijk tickets</button>
+          <button type="button" class="mt-6 w-full rounded-xl bg-yellow-300 px-6 py-3 font-bold text-zinc-900 hover:bg-yellow-200">Bekijk tickets</button>
         </div>
       </article>
     </main>
